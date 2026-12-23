@@ -1,0 +1,190 @@
+/* DevCenterX shared visual rules */
+:root {
+  color-scheme: light dark;
+  --dcx-bg: #eef1f4;
+  --dcx-surface: #fbfcfe;
+  --dcx-text: #16212e;
+  --dcx-muted: #4a5767;
+  --dcx-border: #d6dde5;
+  --dcx-accent: #b3261e;
+  --dcx-accent-hover: #8f1c16;
+  --dcx-accent-contrast: #ffffff;
+  --dcx-accent-soft: rgba(179, 38, 30, 0.1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --dcx-bg: #0a0f16;
+    --dcx-surface: #111823;
+    --dcx-text: #e9eef5;
+    --dcx-muted: #9aa6b6;
+    --dcx-border: #273140;
+    --dcx-accent: #ff6257;
+    --dcx-accent-hover: #ff7b70;
+    --dcx-accent-contrast: #0a0f16;
+    --dcx-accent-soft: rgba(255, 98, 87, 0.16);
+  }
+}
+
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden !important;
+  background: var(--dcx-bg) !important;
+  color: var(--dcx-text) !important;
+  font-family: 'Instrument Sans', system-ui, sans-serif !important;
+  transition: none !important;
+}
+
+body::before {
+  background-image: none !important;
+  animation: none !important;
+  opacity: 0 !important;
+}
+
+#app.card {
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+}
+
+#app .header,
+#app .chat-messages,
+#app .chat-input-container,
+#app .message.ai-message {
+  background: var(--dcx-surface) !important;
+  border-color: var(--dcx-border) !important;
+  box-shadow: none !important;
+  color: var(--dcx-text) !important;
+}
+
+#app .header {
+  border-radius: 0;
+}
+
+#app .logo h1,
+body > .container h1,
+.form-container h1,
+.form-container h2,
+.form-container h3,
+.form-container h4 {
+  color: var(--dcx-text) !important;
+  background: none !important;
+  -webkit-text-fill-color: currentColor !important;
+  text-shadow: none !important;
+  font-family: 'Instrument Sans', system-ui, sans-serif !important;
+}
+
+#app .muted,
+#app .message-content,
+#app .message.ai-message,
+#app .chat-messages,
+.form-container label,
+.form-container p,
+.dcx-card .message {
+  color: var(--dcx-muted) !important;
+}
+
+#app .message.user-message {
+  background: var(--dcx-accent) !important;
+  border-color: var(--dcx-accent) !important;
+  color: var(--dcx-accent-contrast) !important;
+}
+
+#app .primary,
+#app .continue-btn,
+#app .fullscreen-btn,
+.submit-btn,
+.dcx-card .btn-primary,
+.dcx-card .btn-secondary {
+  background: var(--dcx-accent) !important;
+  border-color: var(--dcx-accent) !important;
+  color: var(--dcx-accent-contrast) !important;
+  font-family: 'Instrument Sans', system-ui, sans-serif !important;
+  transition: background-color 180ms ease, border-color 180ms ease, transform 180ms ease !important;
+}
+
+#app .secondary,
+.dcx-card .btn-secondary {
+  background: var(--dcx-surface) !important;
+  border-color: var(--dcx-border) !important;
+  color: var(--dcx-text) !important;
+}
+
+#app .primary:hover,
+#app .continue-btn:hover,
+#app .fullscreen-btn:hover,
+.submit-btn:hover,
+.dcx-card .btn-primary:hover {
+  background: var(--dcx-accent-hover) !important;
+  border-color: var(--dcx-accent-hover) !important;
+}
+
+#chat-input,
+.code-input,
+#math-input,
+.form-container input,
+.form-container textarea,
+.form-container select {
+  max-width: 100%;
+  background: var(--dcx-surface) !important;
+  border-color: var(--dcx-border) !important;
+  color: var(--dcx-text) !important;
+  font-family: 'Instrument Sans', system-ui, sans-serif !important;
+}
+
+.code-input {
+  font-family: 'IBM Plex Mono', monospace !important;
+  font-variant-numeric: tabular-nums;
+}
+
+#chat-input::placeholder,
+.form-container input::placeholder,
+.form-container textarea::placeholder {
+  color: var(--dcx-muted) !important;
+}
+
+#app .preview-actions {
+  border-color: var(--dcx-border) !important;
+}
+
+.form-container,
+.preview-card {
+  background: var(--dcx-surface) !important;
+  border-color: var(--dcx-border) !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+}
+
+.dcx-card {
+  background: var(--dcx-surface) !important;
+  border: 1px solid var(--dcx-border) !important;
+  border-radius: 16px !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+}
+
+.markdown-content pre,
+pre,
+code {
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+:where(button, a, input, textarea, select, [tabindex]):focus-visible {
+  outline: 2px solid var(--dcx-accent) !important;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,20 +1,24 @@
 :root{
-  --bg1:#0a0d1c;
-  --bg2:#1a1b2e;
-  --bg3:#16213e;
-  --accent:#6366f1;
-  --secondary:#8b5cf6;
-  --gold:#fbbf24;
+  color-scheme: light dark;
+  --text-primary:#e9eef5;
+  --text-secondary:#9aa6b6;
+  --accent-contrast:#0a0f16;
+  --bg1:#0a0f16;
+  --bg2:#111823;
+  --bg3:#192331;
+  --accent:#ff6257;
+  --secondary:#ff7b70;
+  --gold:#ff6257;
   --emerald:#10b981;
   --glass:rgba(255,255,255,0.08);
   --glass-border:rgba(255,255,255,0.2);
   --chat-bg:rgba(255,255,255,0.06);
-  --ai-message:rgba(99, 102, 241, 0.12);
-  --user-message:rgba(16, 185, 129, 0.12);
-  --primary-gradient:linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #ec4899 100%);
+  --ai-message:rgba(17, 24, 35, 0.96);
+  --user-message:rgba(255, 98, 87, 0.14);
+  --primary-gradient:linear-gradient(135deg, #ff6257 0%, #ff7b70 100%);
   --success-gradient:linear-gradient(135deg, #10b981 0%, #059669 100%);
-  --gold-gradient:linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
-  --card-gradient:linear-gradient(145deg, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0.05) 100%);
+  --gold-gradient:linear-gradient(135deg, #ff6257 0%, #ff7b70 100%);
+  --card-gradient:#111823;
   --shadow-xl:0 25px 50px -12px rgba(0, 0, 0, 0.6);
   --shadow-glow:0 0 40px rgba(99, 102, 241, 0.15);
   --muted:rgba(255,255,255,0.75);
@@ -24,9 +28,9 @@
 
 html,body{
   height:100%;
-  font-family:'Inter', 'Segoe UI', system-ui, sans-serif;
-  color:#fff;
-  background:radial-gradient(ellipse at top, #1e1b4b 0%, #0f0f23 50%, #000000 100%);
+  font-family:'Instrument Sans', system-ui, sans-serif;
+  color:var(--text-primary);
+  background:var(--bg1);
   -webkit-font-smoothing:antialiased;
   -moz-osx-font-smoothing:grayscale;
   overflow-x:hidden;
@@ -47,7 +51,7 @@ body::before{
     radial-gradient(circle at 25% 50%, rgba(99, 102, 241, 0.06) 0%, transparent 50%),
     radial-gradient(circle at 75% 25%, rgba(139, 92, 246, 0.06) 0%, transparent 50%);
   background-size: 120% 120%, 120% 120%;
-  animation: sparkle 40s linear infinite;
+  animation: none;
   pointer-events:none;
   z-index:-1;
   will-change:transform
@@ -1367,25 +1371,28 @@ h4{font-size:16px;color:var(--muted)}
 /* ===== TEMA CLARO PARA USUARIOS CON FONDO BLANCO ===== */
 @media (prefers-color-scheme: light) {
   :root {
-    --bg1: #f8fafc;
-    --bg2: #f1f5f9;
-    --bg3: #e2e8f0;
-    --accent: #2563eb;
-    --secondary: #4f46e5;
-    --gold: #d97706;
+    --text-primary:#16212e;
+    --text-secondary:#4a5767;
+    --accent-contrast:#ffffff;
+    --bg1: #eef1f4;
+    --bg2: #fbfcfe;
+    --bg3: #e5e9ee;
+    --accent: #b3261e;
+    --secondary: #8f1c16;
+    --gold: #b3261e;
     --emerald: #047857;
     --glass: rgba(0,0,0,0.05);
     --glass-border: rgba(0,0,0,0.1);
     --chat-bg: rgba(0,0,0,0.03);
-    --ai-message: rgba(59, 130, 246, 0.1);
-    --user-message: rgba(5, 150, 105, 0.1);
-    --primary-gradient: linear-gradient(135deg, #2563eb 0%, #4f46e5 50%, #7c3aed 100%);
+    --ai-message: #fbfcfe;
+    --user-message: rgba(179, 38, 30, 0.1);
+    --primary-gradient: linear-gradient(135deg, #b3261e 0%, #8f1c16 100%);
     --success-gradient: linear-gradient(135deg, #047857 0%, #065f46 100%);
-    --gold-gradient: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+    --gold-gradient: linear-gradient(135deg, #b3261e 0%, #8f1c16 100%);
     --card-gradient: linear-gradient(145deg, rgba(255,255,255,0.9) 0%, rgba(255,255,255,0.7) 100%);
     --shadow-xl: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
     --shadow-glow: 0 0 40px rgba(59, 130, 246, 0.2);
-    --muted: rgba(0,0,0,0.85);
+    --muted: #4a5767;
   }
 
   html, body {
