@@ -99,7 +99,7 @@
         
         // Determinar el tema basado en las preferencias del sistema y el fondo actual
         let detectedTheme = 'claro';
-        if (prefersDark || bodyBg.includes('rgb(0, 0, 0)') || bodyBg.includes('rgb(10, 13, 28)') || bodyStyle.includes('dark')) {
+        if (prefersDark || bodyBg.includes('rgb(0, 0, 0)') || bodyBg.includes('#111823') || bodyStyle.includes('dark')) {
             detectedTheme = 'oscuro';
         }
         
@@ -491,28 +491,28 @@ El resultado debe ser una obra maestra digital que combine la elegancia de Apple
         
         // Detectar tipo de negocio y generar contenido apropiado
         let businessType = 'general';
-        let colors = ['#667eea', '#764ba2'];
+        let colors = ['#6db8ff', '#4a5767'];
         let emoji = '🚀';
         let services = ['Excelencia', 'Calidad', 'Innovación'];
         
         if (message.includes('restaurante') || message.includes('comida') || message.includes('cocina')) {
             businessType = 'restaurante';
-            colors = ['#ff6b6b', '#ffa726'];
+            colors = ['#ff7b70', '#c99578'];
             emoji = '🍽️';
             services = ['Menú Especial', 'Reservas', 'Delivery'];
         } else if (message.includes('tienda') || message.includes('ecommerce') || message.includes('productos')) {
             businessType = 'tienda';
-            colors = ['#4ecdc4', '#44a08d'];
+            colors = ['#6db8ff', '#1f66a8'];
             emoji = '🛍️';
             services = ['Productos Premium', 'Envío Gratis', 'Soporte 24/7'];
         } else if (message.includes('médico') || message.includes('salud') || message.includes('clínica')) {
             businessType = 'salud';
-            colors = ['#56ab2f', '#a8e6cf'];
+            colors = ['#1f66a8', '#d5dce4'];
             emoji = '🏥';
             services = ['Consultas', 'Emergencias', 'Citas Online'];
         } else if (message.includes('tecnología') || message.includes('software') || message.includes('app')) {
             businessType = 'tech';
-            colors = ['#667eea', '#764ba2'];
+            colors = ['#6db8ff', '#4a5767'];
             emoji = '💻';
             services = ['Desarrollo', 'Consultoría', 'Soporte'];
         }
@@ -527,7 +527,7 @@ El resultado debe ser una obra maestra digital que combine la elegancia de Apple
     <title>${userMessage} - Página Profesional</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: 'Arial', sans-serif; line-height: 1.6; color: #333; background: #f7fafc; }
+        body { font-family: 'Arial', sans-serif; line-height: 1.6; color: #333; background: #fbfcfe; }
         .header { background: linear-gradient(135deg, ${colors[0]}, ${colors[1]}); color: white; padding: 4rem 0; text-align: center; position: relative; overflow: hidden; }
         .header::before { content: ''; position: absolute; top: -50%; left: -50%; width: 200%; height: 200%; background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%); animation: rotate 20s linear infinite; }
         .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; position: relative; z-index: 1; }
@@ -539,8 +539,8 @@ El resultado debe ser una obra maestra digital que combine la elegancia de Apple
         .card { background: white; padding: 2.5rem; border-radius: 20px; box-shadow: 0 15px 35px rgba(0,0,0,0.1); transition: all 0.3s ease; border: 1px solid rgba(255,255,255,0.2); }
         .card:hover { transform: translateY(-10px); box-shadow: 0 25px 50px rgba(0,0,0,0.15); }
         .card h3 { color: ${colors[0]}; margin-bottom: 1rem; font-size: 1.4rem; }
-        .about { background: linear-gradient(45deg, #f0f2f5, #ffffff); text-align: center; }
-        .contact { background: linear-gradient(135deg, #2d3748, #4a5568); color: white; text-align: center; }
+        .about { background: linear-gradient(45deg, #fbfcfe, #ffffff); text-align: center; }
+        .contact { background: linear-gradient(135deg, #273140, #4a5767); color: white; text-align: center; }
         .btn { display: inline-block; background: linear-gradient(45deg, ${colors[0]}, ${colors[1]}); color: white; padding: 15px 35px; text-decoration: none; border-radius: 30px; margin-top: 1.5rem; transition: all 0.3s ease; font-weight: bold; box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
         .btn:hover { transform: translateY(-3px); box-shadow: 0 8px 25px rgba(0,0,0,0.3); }
         .feature { text-align: center; margin: 2rem 0; }
@@ -664,17 +664,17 @@ El resultado debe ser una obra maestra digital que combine la elegancia de Apple
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body { font-family: 'Arial', sans-serif; line-height: 1.6; color: #333; }
-        .header { background: linear-gradient(135deg, #ff6b6b, #ffa726); color: white; padding: 2rem 0; text-align: center; }
+        .header { background: linear-gradient(135deg, #ff7b70, #c99578); color: white; padding: 2rem 0; text-align: center; }
         .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
         .hero h1 { font-size: 3rem; margin-bottom: 1rem; }
         .hero p { font-size: 1.2rem; margin-bottom: 2rem; }
         .section { padding: 4rem 0; }
-        .menu { background: #f8f9fa; }
+        .menu { background: #fbfcfe; }
         .menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 2rem; }
         .menu-item { background: white; padding: 1.5rem; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
-        .contact { background: #2c3e50; color: white; text-align: center; }
+        .contact { background: #273140; color: white; text-align: center; }
         .contact h2 { margin-bottom: 1rem; }
-        .btn { display: inline-block; background: #ff6b6b; color: white; padding: 12px 30px; text-decoration: none; border-radius: 25px; margin-top: 1rem; }
+        .btn { display: inline-block; background: #ff7b70; color: white; padding: 12px 30px; text-decoration: none; border-radius: 25px; margin-top: 1rem; }
     </style>
 </head>
 <body>
@@ -733,18 +733,18 @@ El resultado debe ser una obra maestra digital que combine la elegancia de Apple
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body { font-family: 'Arial', sans-serif; line-height: 1.6; color: #333; }
-        .header { background: linear-gradient(135deg, #667eea, #764ba2); color: white; padding: 2rem 0; }
+        .header { background: linear-gradient(135deg, #6db8ff, #4a5767); color: white; padding: 2rem 0; }
         .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
         .hero { text-align: center; }
         .hero h1 { font-size: 3rem; margin-bottom: 1rem; }
         .hero p { font-size: 1.2rem; margin-bottom: 2rem; }
         .section { padding: 4rem 0; }
-        .services { background: #f8f9fa; }
+        .services { background: #fbfcfe; }
         .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 2rem; }
         .service-card { background: white; padding: 2rem; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); text-align: center; }
         .about { text-align: center; }
-        .contact { background: #2c3e50; color: white; text-align: center; }
-        .btn { display: inline-block; background: #667eea; color: white; padding: 12px 30px; text-decoration: none; border-radius: 25px; margin-top: 1rem; }
+        .contact { background: #273140; color: white; text-align: center; }
+        .btn { display: inline-block; background: #6db8ff; color: white; padding: 12px 30px; text-decoration: none; border-radius: 25px; margin-top: 1rem; }
     </style>
 </head>
 <body>
@@ -800,16 +800,16 @@ El resultado debe ser una obra maestra digital que combine la elegancia de Apple
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body { font-family: 'Arial', sans-serif; line-height: 1.6; color: #333; }
-        .header { background: linear-gradient(135deg, #4ecdc4, #44a08d); color: white; padding: 2rem 0; text-align: center; }
+        .header { background: linear-gradient(135deg, #6db8ff, #1f66a8); color: white; padding: 2rem 0; text-align: center; }
         .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
         .hero h1 { font-size: 3rem; margin-bottom: 1rem; }
         .hero p { font-size: 1.2rem; margin-bottom: 2rem; }
         .section { padding: 4rem 0; }
-        .products { background: #f8f9fa; }
+        .products { background: #fbfcfe; }
         .products-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-top: 2rem; }
         .product-card { background: white; padding: 1.5rem; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); text-align: center; }
-        .contact { background: #2c3e50; color: white; text-align: center; }
-        .btn { display: inline-block; background: #4ecdc4; color: white; padding: 12px 30px; text-decoration: none; border-radius: 25px; margin-top: 1rem; }
+        .contact { background: #273140; color: white; text-align: center; }
+        .btn { display: inline-block; background: #6db8ff; color: white; padding: 12px 30px; text-decoration: none; border-radius: 25px; margin-top: 1rem; }
     </style>
 </head>
 <body>
@@ -1593,10 +1593,10 @@ El resultado debe ser una obra maestra digital que combine la elegancia de Apple
             minInterval: 60,         // Intervalo mínimo optimizado para jugabilidad fluida
             maxInterval: 120,        // Intervalo máximo que permite respirar
             types: [
-                { width: 15, height: 25, color: '#ef4444', points: 15 },     // Obstáculo bajo - más puntos
-                { width: 12, height: 35, color: '#dc2626', points: 25 },     // Obstáculo alto - más puntos
-                { width: 20, height: 20, color: '#b91c1c', points: 20 },     // Obstáculo cuadrado - más puntos
-                { width: 8, height: 40, color: '#991b1b', points: 35 }       // Obstáculo muy alto - muchos puntos
+                { width: 15, height: 25, color: '#ff6257', points: 15 },     // Obstáculo bajo - más puntos
+                { width: 12, height: 35, color: '#b3261e', points: 25 },     // Obstáculo alto - más puntos
+                { width: 20, height: 20, color: '#b3261e', points: 20 },     // Obstáculo cuadrado - más puntos
+                { width: 8, height: 40, color: '#b3261e', points: 35 }       // Obstáculo muy alto - muchos puntos
             ],
             doubleChance: 0.15,      // Obstáculos múltiples balanceados
             tripleChance: 0.03       // Triples ocasionales para desafío
@@ -1847,7 +1847,7 @@ El resultado debe ser una obra maestra digital que combine la elegancia de Apple
             
             if (guess === numberGame.secretNumber) {
                 hintElement.textContent = `🎉 ¡CORRECTO! Era ${numberGame.secretNumber}. Lo lograste en ${numberGame.attempts} intentos.`;
-                hintElement.style.color = '#10b981';
+                hintElement.style.color = '#1f66a8';
                 const points = Math.max(100 - (numberGame.attempts * 10), 10);
                 allGamesScores.number += points;
                 updateTotalScore();
@@ -1859,7 +1859,7 @@ El resultado debe ser una obra maestra digital que combine la elegancia de Apple
                 }, 3000);
             } else if (numberGame.attempts >= numberGame.maxAttempts) {
                 hintElement.textContent = `😞 Se acabaron los intentos. El número era ${numberGame.secretNumber}`;
-                hintElement.style.color = '#ef4444';
+                hintElement.style.color = '#ff6257';
                 numberGame.gameActive = false;
                 
                 // Nuevo juego después de 3 segundos
@@ -1869,7 +1869,7 @@ El resultado debe ser una obra maestra digital que combine la elegancia de Apple
             } else {
                 const hint = guess < numberGame.secretNumber ? 'más alto' : 'más bajo';
                 hintElement.textContent = `${guess < numberGame.secretNumber ? '📈' : '📉'} El número es ${hint}. Te quedan ${numberGame.maxAttempts - numberGame.attempts} intentos.`;
-                hintElement.style.color = '#6366f1';
+                hintElement.style.color = '#6db8ff';
             }
             
             inputElement.value = '';
@@ -2009,7 +2009,7 @@ El resultado debe ser una obra maestra digital que combine la elegancia de Apple
             const answer = parseInt(inputElement.value);
             if (isNaN(answer)) {
                 feedbackElement.textContent = '⚠️ Ingresa un número válido';
-                feedbackElement.style.color = '#ef4444';
+                feedbackElement.style.color = '#ff6257';
                 return;
             }
             
@@ -2017,7 +2017,7 @@ El resultado debe ser una obra maestra digital que combine la elegancia de Apple
                 mathGame.correctCount++;
                 correctElement.textContent = mathGame.correctCount;
                 feedbackElement.textContent = '✅ ¡Correcto!';
-                feedbackElement.style.color = '#10b981';
+                feedbackElement.style.color = '#1f66a8';
                 
                 // Otorgar puntos (más puntos por rapidez)
                 const timeBonus = Math.max(10 - mathGame.elapsedTime % 10, 1);
@@ -2027,7 +2027,7 @@ El resultado debe ser una obra maestra digital que combine la elegancia de Apple
                 generateMathProblem();
             } else {
                 feedbackElement.textContent = `❌ Incorrecto. La respuesta era ${mathGame.correctAnswer}`;
-                feedbackElement.style.color = '#ef4444';
+                feedbackElement.style.color = '#ff6257';
                 
                 setTimeout(() => {
                     generateMathProblem();
@@ -2279,9 +2279,9 @@ El resultado debe ser una obra maestra digital que combine la elegancia de Apple
         function render() {
             // Limpiar canvas con gradiente de fondo
             const gradient = ctx.createLinearGradient(0, 0, 0, canvas.height);
-            gradient.addColorStop(0, '#0f172a');
-            gradient.addColorStop(0.7, '#1e293b');
-            gradient.addColorStop(1, '#334155');
+            gradient.addColorStop(0, '#111823');
+            gradient.addColorStop(0.7, '#192331');
+            gradient.addColorStop(1, '#273140');
             ctx.fillStyle = gradient;
             ctx.fillRect(0, 0, canvas.width, canvas.height);
 
@@ -2295,13 +2295,13 @@ El resultado debe ser una obra maestra digital que combine la elegancia de Apple
 
             // Dibujar suelo con gradiente y brillo
             const groundGradient = ctx.createLinearGradient(0, 120, 0, 150);
-            groundGradient.addColorStop(0, '#10b981');
-            groundGradient.addColorStop(1, '#047857');
+            groundGradient.addColorStop(0, '#1f66a8');
+            groundGradient.addColorStop(1, '#174f84');
             ctx.fillStyle = groundGradient;
             ctx.fillRect(0, 120, canvas.width, 30);
             
             // Brillo del suelo
-            ctx.fillStyle = 'rgba(16,185,129,0.3)';
+            ctx.fillStyle = 'rgba(31, 102, 168, 0.3)';
             ctx.fillRect(0, 118, canvas.width, 4);
 
             // Dibujar dino con efectos mejorados
@@ -2309,9 +2309,9 @@ El resultado debe ser una obra maestra digital que combine la elegancia de Apple
                 game.dino.x + game.dino.width/2, game.dino.y + game.dino.height/2, 0,
                 game.dino.x + game.dino.width/2, game.dino.y + game.dino.height/2, game.dino.width
             );
-            dinoGradient.addColorStop(0, '#34d399');
-            dinoGradient.addColorStop(0.7, '#10b981');
-            dinoGradient.addColorStop(1, '#047857');
+            dinoGradient.addColorStop(0, '#1f66a8');
+            dinoGradient.addColorStop(0.7, '#1f66a8');
+            dinoGradient.addColorStop(1, '#174f84');
             
             ctx.fillStyle = dinoGradient;
             ctx.fillRect(game.dino.x, game.dino.y, game.dino.width, game.dino.height);
@@ -2326,7 +2326,7 @@ El resultado debe ser una obra maestra digital que combine la elegancia de Apple
             
             // Brillo del dino cuando salta
             if (game.dino.jumping) {
-                ctx.strokeStyle = 'rgba(52,211,153,0.8)';
+                ctx.strokeStyle = 'rgba(31, 102, 168, 0.8)';
                 ctx.lineWidth = 2;
                 ctx.strokeRect(game.dino.x - 2, game.dino.y - 2, game.dino.width + 4, game.dino.height + 4);
             }
@@ -2360,7 +2360,7 @@ El resultado debe ser una obra maestra digital que combine la elegancia de Apple
                 
                 // Indicador de puntos para obstáculos especiales
                 if (obstacle.points > 15) {
-                    ctx.fillStyle = '#facc15';
+                    ctx.fillStyle = '#8a5a3e';
                     ctx.font = 'bold 10px Arial';
                     ctx.fillText(`+${obstacle.points}`, obstacle.x + 2, obstacle.y - 5);
                 }
@@ -2386,26 +2386,26 @@ El resultado debe ser una obra maestra digital que combine la elegancia de Apple
             }
 
             // Dibujar información del juego con efectos
-            ctx.shadowColor = 'rgba(16,185,129,0.8)';
+            ctx.shadowColor = 'rgba(31, 102, 168, 0.8)';
             ctx.shadowBlur = 10;
-            ctx.fillStyle = '#10b981';
+            ctx.fillStyle = '#1f66a8';
             ctx.font = 'bold 16px Arial';
             ctx.fillText(`Puntos: ${game.score}`, 10, 25);
             
             // Nivel de dificultad actual
             const currentDiff = getCurrentDifficulty();
             const level = DINO_GAME_CONFIG.difficultyLevels.indexOf(currentDiff) + 1;
-            ctx.fillStyle = 'rgba(34,197,94,0.9)';
+            ctx.fillStyle = 'rgba(31, 102, 168, 0.9)';
             ctx.font = 'bold 12px Arial';
             ctx.fillText(`Nivel: ${level}/5`, 10, 45);
             
             // Velocidad actual
-            ctx.fillStyle = 'rgba(34,197,94,0.7)';
+            ctx.fillStyle = 'rgba(31, 102, 168, 0.7)';
             ctx.fillText(`Velocidad: ${game.speed.toFixed(1)}x`, 10, 60);
             
             // Indicador de obstáculos múltiples
             if (currentDiff.doubleChance > 0.2) {
-                ctx.fillStyle = 'rgba(239,68,68,0.8)';
+                ctx.fillStyle = 'rgba(255, 98, 87, 0.8)';
                 ctx.font = 'bold 10px Arial';
                 ctx.fillText('¡OBSTÁCULOS MÚLTIPLES!', 10, 75);
             }
@@ -2415,7 +2415,7 @@ El resultado debe ser una obra maestra digital que combine la elegancia de Apple
             
             // Efectos de colisión
             if (game.collision) {
-                ctx.fillStyle = 'rgba(239,68,68,0.3)';
+                ctx.fillStyle = 'rgba(255, 98, 87, 0.3)';
                 ctx.fillRect(0, 0, canvas.width, canvas.height);
                 game.collision = false;
             }
